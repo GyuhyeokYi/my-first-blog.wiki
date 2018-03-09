@@ -1,4 +1,4 @@
-Welcome to the my-first-blog wiki!
+장고프레임워크(Django framework)를 이용한 웹사이트(관리자페이지) 구축을 실습하는 곳입니다.
 
 장고프로젝트 참고사이트
 - https://tutorial.djangogirls.org/ko/
